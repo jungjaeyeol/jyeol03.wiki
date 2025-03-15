@@ -76,7 +76,7 @@ void loop() {
 ```
 
 ### 6-1. 실습 예제 실행 결과
-<img src="[이미지_URL](https://github.com/user-attachments/assets/bef72883-c7cd-46fe-819c-53c9e6122d71)" width="300" height="300">
+![KakaoTalk_20250312_163523613](https://github.com/user-attachments/assets/5126ef78-0ff4-4ad4-8055-9d71c41f1501)
 
 - 코드를 실행하면 파란불이 깜빡거리며 실행된다.
 - 코드의 수치를 3000이면 3초, 200이면 0.2초가 된다.  즉, 수치를 늘리면 시간이 늘어나고 수치를 줄이면 깜빡이는 시간이 줄어든다.
