@@ -58,7 +58,7 @@ IDE(Integrated Development Environment)는 소프트웨어 개발을 효율적�
 
 ### 5. CP210x 다운로드
 - [CP210x 홈페이지](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers) 
-- 장치 관리자에서 연결되어 있는지 확인하기. (
+- 장치 관리자에서 연결되어 있는지 확인하기. (포터가 연결되어있는지 확인하기)
 
 ### 6. 실습 예제 실행하기 (Blink)
 
