@@ -108,7 +108,7 @@ void loop() {
 
 https://github.com/user-attachments/assets/227a8d24-1f11-427a-98fb-b5c06877ec66
 
-# 4. 알게된 점.
+# 4. 알게된 점
 - GPIO의 의미와 주요 특성들
 - 디지털 출력의 의미와 주요특성 4가지.
 - buttonState 에 !를 붙히면 반전된다는것
