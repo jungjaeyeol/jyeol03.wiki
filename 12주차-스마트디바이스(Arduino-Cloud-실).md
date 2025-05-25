@@ -151,7 +151,9 @@ https://github.com/user-attachments/assets/791384dd-fdc9-4374-8639-30084e6aac29
 - Chart는 온도에 따라서 실시간으로 그래프가 움직이는걸 볼 수 있다.
 
 ## 느낀점
-- 이번 실습을 통해서 Arduino 앱에서 만에서 할 수 있는것이 아닌, Arduino Cloud 에서도 실습을 할 수 있다는걸 알게되었고 오히려 Arduino Cloud가 더 괜찮고 편하다고 생각하였다.
+- 이번 실습을 통해서 Arduino 앱에서 만에서 할 수 있는것이 아닌, 
+  Arduino Cloud 에서도 실습을 할 수 있다는걸 알게되었고
+  오히려 Arduino Cloud가 더 괜찮고 편하다고 생각하였다.
 
 ## 주의사항 
 - 이번 실습도 마찬가지로 핫스팟을 ESP32랑 연결해야된다
