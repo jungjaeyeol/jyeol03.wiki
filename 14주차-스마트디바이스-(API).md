@@ -281,6 +281,6 @@ String urlencode(String str) {
  - 2. "한국환경화_에어코리아_대기 오염정보"를 활용하여 신청을 진행한다
  - 3. serviceKey 를 무조건 복사해야한다. (복사해두지 않으면 실습 진행불가)
 
-- 실습 결과
+## 실습 결과
 
 <img src="https://github.com/user-attachments/assets/40a16426-d7f8-421d-bfea-d5965a619d8b" width="600" />
