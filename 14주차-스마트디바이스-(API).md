@@ -98,7 +98,7 @@ void loop() {
 
 <img src="https://github.com/user-attachments/assets/13cec7d6-8186-4536-824c-451f68d28c79" width="600" />
 
-## 실습2 (한국 시간 표기)
+## 🤓 실습2 (한국 시간 표기)
 
 - 실습 코드
 
